@@ -6,8 +6,6 @@ set(CMAKE_CXX_STANDARD 20)
 add_executable(Ejemplo_Clases_Abstractas main.cpp
         Persona.cpp
         Persona.h
-        Horario.cpp
-        Horario.h
         Alumno.cpp
         Alumno.h
         Empleado.cpp

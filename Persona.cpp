@@ -5,7 +5,7 @@
 #include "Persona.h"
 
 //constructores
-Persona::Persona():nombre(""), apellido(""), edad(0), id(0) {
+Persona::Persona():nombre(""), apellido(""), edad(0), id("") {
 }
 
 Persona::Persona(string nombre, string apellido, int edad, string id) {
