@@ -8,8 +8,6 @@ add_executable(Ejemplo_Clases_Abstractas main.cpp
         Persona.h
         Alumno.cpp
         Alumno.h
-        Empleado.cpp
-        Empleado.h
         Profesor.cpp
         Profesor.h
 )
