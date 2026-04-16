@@ -1,0 +1,16 @@
+//
+// Created by cbalb on 16/04/2026.
+//
+
+#ifndef EJEMPLO_CLASES_ABSTRACTAS_EMPLEADO_H
+#define EJEMPLO_CLASES_ABSTRACTAS_EMPLEADO_H
+
+
+
+class Empleado {
+
+};
+
+
+
+#endif //EJEMPLO_CLASES_ABSTRACTAS_EMPLEADO_H
