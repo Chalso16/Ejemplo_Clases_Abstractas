@@ -13,7 +13,7 @@ using namespace std;
 int main() {
     try {
         // Vector de punteros inteligentes a la clase abstracta base (Persona)
-        vector<shared_ptr<Persona>> clase;
+        vector<shared_ptr<Persona>> aula;
 
         //1º Alumno
         shared_ptr<Alumno> alumno1 = make_shared<Alumno>("Ingenieria Informatica", 2, true);
@@ -21,7 +21,7 @@ int main() {
         alumno1->setApellido("Perez");
         alumno1->setEdad(20);
         alumno1->setId("12345");
-        clase.push_back(alumno1);
+        aula.push_back(alumno1); //añadimos el alumno al aula
 
         //2º Alumno
         shared_ptr<Alumno> alumno2 = make_shared<Alumno>("Matematicas", 3, false);
@@ -29,7 +29,7 @@ int main() {
         alumno2->setApellido("Garcia");
         alumno2->setEdad(21);
         alumno2->setId("67890");
-        clase.push_back(alumno2);
+        aula.push_back(alumno2); //añadimos el alumno al aula
 
         //3º Alumno
         shared_ptr<Alumno> alumno3 = make_shared<Alumno>("Fisica", 1, true);
@@ -37,7 +37,7 @@ int main() {
         alumno3->setApellido("Lopez");
         alumno3->setEdad(19);
         alumno3->setId("11223");
-        clase.push_back(alumno3);
+        aula.push_back(alumno3); //añadimos el alumno al aula
 
 
         //1º Profesor
@@ -46,12 +46,12 @@ int main() {
         profe1->setApellido("Gomez");
         profe1->setEdad(35);
         profe1->setId("54321");
-        clase.push_back(profe1);
+        aula.push_back(profe1); //añadimos el profesor al aula
 
 
         cout << "============= POLIMORFISMO =============" << endl << endl;
 
-        for (const auto& persona : clase) {
+        for (const auto& persona : aula) {
             persona->mostrarDatos();
             cout << "----------------------------------------------------" << endl;
         }
